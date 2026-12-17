@@ -1,0 +1,5 @@
+import { cn } from "@/lib/utils";
+
+export const Skeleton = ({ className }: { className?: string }) => (
+  <div aria-hidden className={cn("bg-surface-muted animate-pulse rounded-sm", className)} />
+);
