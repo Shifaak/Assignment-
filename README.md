@@ -1,7 +1,7 @@
 # Creators.app
 
 Next.js 16 (App Router, Cache Components) · React 19 · TypeScript (strict) · Tailwind 4.
-Built from the Figma file `direct-sales-flow` → page **assignment**.
+
 Website link: https://assessment-chi-indol.vercel.app/ 
 
 | Status | Flow                                                                                                                              |
